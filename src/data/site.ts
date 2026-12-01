@@ -11,8 +11,10 @@ export const site = {
   resume: '/files/Resume.pdf',
   // Cal.com booking link without the domain. An empty string hides the booking widget and links.
   calLink: 'harris-ahmad/30min' as string,
-  ogImage: '/images/profile-pic.png',
-  avatar: '/images/profile-pic-350.jpg',
+  ogImage: '/images/profile-photo.jpg',
+  avatar: '/images/profile-avatar.jpg',
+  // The full photo the avatar opens; also the image for link previews
+  photo: { src: '/images/profile-photo.jpg', width: 1024, height: 768, alt: 'Harris Ahmad sitting in a lecture hall' },
   profiles: [
     { label: 'GitHub', href: 'https://github.com/harris-ahmad' },
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/harris-ahmad1' },

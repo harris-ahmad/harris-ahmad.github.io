@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
+import AvatarLightbox from '../components/AvatarLightbox.astro';
 import { site, bookingEnabled } from '../data/site';
 import { news, monthLabel, inlineLinks } from '../data/news';
 
@@ -21,7 +22,7 @@ const ext = '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke=
   <!-- Hero -->
   <section class="hero" aria-labelledby="name">
     <div class="hero-id">
-      <img class="avatar" src={site.avatar} alt="Portrait of Harris Ahmad" width="72" height="72" fetchpriority="high" />
+      <AvatarLightbox />
       <div class="id-text">
         <h1 id="name">Harris Ahmad</h1>
         <p class="whoami">{site.pronouns} · {site.location}</p>
@@ -409,16 +410,6 @@ const ext = '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke=
     display: flex;
     align-items: center;
     gap: 1.5rem;
-  }
-
-  .avatar {
-    width: 4.5rem;
-    height: 4.5rem;
-    border-radius: 50%;
-    object-fit: cover;
-    flex: none;
-    background: var(--tint);
-    box-shadow: 0 0 0 1px var(--rule);
   }
 
   .id-text {
@@ -1014,11 +1005,6 @@ const ext = '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke=
 
     .lede {
       font-size: 1.375rem;
-    }
-
-    .avatar {
-      width: 3.5rem;
-      height: 3.5rem;
     }
 
     .hero-id {
